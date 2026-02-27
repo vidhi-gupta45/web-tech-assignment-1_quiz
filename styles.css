@@ -1,0 +1,145 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main Card */
+.container {
+  background: white;
+  width: 90%;
+  max-width: 650px;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Headings Centered */
+h1, h2 {
+  text-align: center;
+  color: #1e3c72;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #2193b0, #6dd5ed);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Question */
+#question {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Options - 4 separate lines */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Option buttons */
+.options button {
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #2193b0;
+  background-color: #f0f8ff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+/* Hover effect */
+.options button:hover {
+  background-color: #d0ecff;
+  transform: translateX(5px);
+}
+
+/* Selected option BEFORE submit */
+.selected {
+  background-color: #2193b0 !important;
+  color: white !important;
+  border-color: #1e3c72 !important;
+}
+
+/* Correct and wrong colors AFTER submit */
+.correct {
+  background-color: #4CAF50 !important;
+  color: white !important;
+}
+
+.wrong {
+  background-color: #e74c3c !important;
+  color: white !important;
+}
+
+/* Feedback */
+.feedback {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 16px;
+  color: #1e3c72;
+}
+
+/* Admin textarea */
+textarea {
+  width: 100%;
+  height: 180px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #2193b0;
+  margin-bottom: 10px;
+  resize: none;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .container {
+    padding: 25px;
+  }
+
+  #question {
+    font-size: 16px;
+  }
+}
